@@ -6,6 +6,8 @@ Independent technical work by **Mhamed Askoure** · Python / PostgreSQL · Remot
 
 **Request an audit:** [Email zongsm@gmail.com](mailto:zongsm@gmail.com?subject=PostgreSQL%20Slow%20Query%20Audit%20-%20%24300)
 
+**Technical deep-dive:** [PostgreSQL Slow Queries — Evidence-Based Audit Walkthrough (case study + contact)](TECHNICAL_CASE_STUDY.md).
+
 ## Who this is for
 
 SaaS, data engineering and API teams experiencing slow SQL endpoints, excessive full-table scans, suboptimal indexes, large PostgreSQL CPU/I/O use, or increased latency under load.
