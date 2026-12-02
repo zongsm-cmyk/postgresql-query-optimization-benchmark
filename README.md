@@ -1,16 +1,18 @@
-# PostgreSQL Slow-Query Audit — Fixed-Scope B2B Service
+# PostgreSQL Query Optimization Audit — Fixed-Price Slow SQL Diagnosis
 
 Independent technical work by **Mhamed Askoure** · Python / PostgreSQL · Remote from Morocco.
 
 **Commercial offer:** A fixed-price **$300 PostgreSQL query-performance audit**, with a written report delivered within **48 hours after** we agree the scope and receive suitable sanitized diagnostics. No production database credentials needed by email.
 
-**Request an audit:** [Email zongsm@gmail.com](mailto:zongsm@gmail.com?subject=PostgreSQL%20Slow%20Query%20Audit%20-%20%24300)
+**Request a $300 PostgreSQL performance audit:** [Email zongsm@gmail.com](mailto:zongsm@gmail.com?subject=PostgreSQL%20Slow%20Query%20Audit%20-%20%24300)
+
+[Audit scope and deliverables](#who-this-is-for) · [SQL indexing example](#demonstration-multi-tenant-telemetry-query) · [How to request a paid audit](#start-with-a-paid-diagnosis)
 
 **Technical deep-dive:** [PostgreSQL Slow Queries — Evidence-Based Audit Walkthrough (case study + contact)](TECHNICAL_CASE_STUDY.md).
 
 ## Who this is for
 
-SaaS, data engineering and API teams experiencing slow SQL endpoints, excessive full-table scans, suboptimal indexes, large PostgreSQL CPU/I/O use, or increased latency under load.
+For SaaS, data engineering and API teams looking for a PostgreSQL performance consultant to diagnose slow SQL queries, full-table scans, unsuitable indexes, high CPU/I/O or increased API latency. This is a written query execution-plan and index review, not an automatic production optimization or a managed database service.
 
 **Audit scope ($300 fixed):**
 
@@ -63,7 +65,7 @@ Email **zongsm@gmail.com** with:
 
 - PostgreSQL major version and hosting environment.
 - A brief description of the affected workload and success criterion.
-- Up to 3 sanitized queries, `EXPLAIN (ANALYZE, BUFFERS)` plans and relevant indexes (redact PII, credentials and confidential literals).
+- Up to 3 sanitized queries, relevant indexes and safe `EXPLAIN (ANALYZE, BUFFERS)` plans after agreeing how to share diagnostics. `ANALYZE` executes the query; use it only for approved read-only queries in a suitable environment. Redact PII, credentials and confidential literals.
 - Whether a 48-hour written audit for $300 matches your budget.
 
 I'll confirm fit, written scope, acceptance criteria, payment arrangement, and the start time before requesting any work.
