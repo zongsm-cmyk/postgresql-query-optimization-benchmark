@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="PostgreSQL slow-query audit infographic illustrating five steps: baseline, diagnose, hypothesize, validate, rollback.">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08172a"/><stop offset=".48" stop-color="#071f33"/><stop offset="1" stop-color="#071020"/></linearGradient>
+<linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#13304a"/><stop offset="1" stop-color="#0d2133"/></linearGradient>
+<filter id="glow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="15"/></filter>
+</defs>
+<rect width="1600" height="900" fill="url(#bg)"/>
+<ellipse cx="800" cy="460" rx="670" ry="220" fill="#00abc5" opacity=".07" filter="url(#glow)"/>
+<g stroke="#18384b" stroke-opacity=".6"><path d="M0 742 H1600 M0 790 H1600 M0 840 H1600 M0 890 H1600"/></g>
+<text x="800" y="116" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="70" fill="#f2f7fc">PostgreSQL <tspan fill="#ffc868">Slow-Query Audit</tspan></text>
+<text x="800" y="179" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="500" font-size="37" fill="#9bd9e9">Evidence first. Changes second.</text>
+<rect x="400" y="213" width="800" height="3" rx="1.5" fill="#24d5d7" opacity=".72"/>
+<g transform="translate(38,290)">
+<rect x="0" y="0" width="289" height="390" rx="22" fill="url(#card)" stroke="#41d3fa" stroke-opacity=".72" stroke-width="2.6"/>
+<path d="M 0 88 H 289" stroke="#55758f" stroke-opacity=".48"/>
+<rect x="22" y="22" width="58" height="48" rx="12" fill="#1f374f" stroke="#41d3fa" stroke-width="1"/>
+<text x="51" y="54" font-size="27" font-weight="800" text-anchor="middle" fill="#f8c86d">01</text>
+<text x="100" y="54" font-size="23" font-weight="750" letter-spacing=".7" fill="#f2f8ff">BASELINE</text>
+<g transform="translate(91,115)" fill="none" stroke="#41d3fa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 33 L38 50 L20 67 M52 70 H82"/></g>
+<path d="M24 244 H265" stroke="#3c6981" stroke-opacity=".4" stroke-width="1.3"/>
+<text x="144" y="290" fill="#eef7fd" font-size="23" text-anchor="middle" font-weight="620">Safe EXPLAIN</text>
+<text x="144" y="328" fill="#c1d9e6" font-size="21" text-anchor="middle">ANALYZE + BUFFERS</text>
+</g>
+<g transform="translate(351,290)">
+<rect x="0" y="0" width="289" height="390" rx="22" fill="url(#card)" stroke="#38dbd0" stroke-opacity=".72" stroke-width="2.6"/>
+<path d="M 0 88 H 289" stroke="#55758f" stroke-opacity=".48"/>
+<rect x="22" y="22" width="58" height="48" rx="12" fill="#1f374f" stroke="#38dbd0" stroke-width="1"/>
+<text x="51" y="54" font-size="27" font-weight="800" text-anchor="middle" fill="#f8c86d">02</text>
+<text x="100" y="54" font-size="23" font-weight="750" letter-spacing=".7" fill="#f2f8ff">DIAGNOSE</text>
+<g transform="translate(91,115)" fill="none" stroke="#38dbd0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M53 35 a23 23 0 1 0 .1 0 M70 68 L91 89"/></g>
+<path d="M24 244 H265" stroke="#3c6981" stroke-opacity=".4" stroke-width="1.3"/>
+<text x="144" y="290" fill="#eef7fd" font-size="23" text-anchor="middle" font-weight="620">Rows, I/O,</text>
+<text x="144" y="328" fill="#c1d9e6" font-size="21" text-anchor="middle">plans &amp; indexes</text>
+</g>
+<g transform="translate(664,290)">
+<rect x="0" y="0" width="289" height="390" rx="22" fill="url(#card)" stroke="#fbc45e" stroke-opacity=".72" stroke-width="2.6"/>
+<path d="M 0 88 H 289" stroke="#55758f" stroke-opacity=".48"/>
+<rect x="22" y="22" width="58" height="48" rx="12" fill="#1f374f" stroke="#fbc45e" stroke-width="1"/>
+<text x="51" y="54" font-size="27" font-weight="800" text-anchor="middle" fill="#f8c86d">03</text>
+<text x="100" y="54" font-size="23" font-weight="750" letter-spacing=".7" fill="#f2f8ff">HYPOTHESIZE</text>
+<g transform="translate(91,115)" fill="none" stroke="#fbc45e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M28 42 L40 55 L61 27 M28 73 H78"/></g>
+<path d="M24 244 H265" stroke="#3c6981" stroke-opacity=".4" stroke-width="1.3"/>
+<text x="144" y="290" fill="#eef7fd" font-size="23" text-anchor="middle" font-weight="620">Candidate index</text>
+<text x="144" y="328" fill="#c1d9e6" font-size="21" text-anchor="middle">or SQL rewrite</text>
+</g>
+<g transform="translate(977,290)">
+<rect x="0" y="0" width="289" height="390" rx="22" fill="url(#card)" stroke="#41d3fa" stroke-opacity=".72" stroke-width="2.6"/>
+<path d="M 0 88 H 289" stroke="#55758f" stroke-opacity=".48"/>
+<rect x="22" y="22" width="58" height="48" rx="12" fill="#1f374f" stroke="#41d3fa" stroke-width="1"/>
+<text x="51" y="54" font-size="27" font-weight="800" text-anchor="middle" fill="#f8c86d">04</text>
+<text x="100" y="54" font-size="23" font-weight="750" letter-spacing=".7" fill="#f2f8ff">VALIDATE</text>
+<g transform="translate(91,115)" fill="none" stroke="#41d3fa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M28 33 H64 M28 53 H85 M28 73 H52"/></g>
+<path d="M24 244 H265" stroke="#3c6981" stroke-opacity=".4" stroke-width="1.3"/>
+<text x="144" y="290" fill="#eef7fd" font-size="23" text-anchor="middle" font-weight="620">Comparable</text>
+<text x="144" y="328" fill="#c1d9e6" font-size="21" text-anchor="middle">before vs after</text>
+</g>
+<g transform="translate(1290,290)">
+<rect x="0" y="0" width="289" height="390" rx="22" fill="url(#card)" stroke="#38dbd0" stroke-opacity=".72" stroke-width="2.6"/>
+<path d="M 0 88 H 289" stroke="#55758f" stroke-opacity=".48"/>
+<rect x="22" y="22" width="58" height="48" rx="12" fill="#1f374f" stroke="#38dbd0" stroke-width="1"/>
+<text x="51" y="54" font-size="27" font-weight="800" text-anchor="middle" fill="#f8c86d">05</text>
+<text x="100" y="54" font-size="23" font-weight="750" letter-spacing=".7" fill="#f2f8ff">ROLLBACK</text>
+<g transform="translate(91,115)" fill="none" stroke="#38dbd0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M68 33 A28 28 0 1 0 78 75 M69 33 L48 31 M69 33 L69 55"/></g>
+<path d="M24 244 H265" stroke="#3c6981" stroke-opacity=".4" stroke-width="1.3"/>
+<text x="144" y="290" fill="#eef7fd" font-size="23" text-anchor="middle" font-weight="620">Cost, risk</text>
+<text x="144" y="328" fill="#c1d9e6" font-size="21" text-anchor="middle">&amp; safe release</text>
+</g>
+<rect x="244" y="758" width="1112" height="81" rx="26" fill="#11263c" stroke="#f7bc5d" stroke-width="2"/>
+<text x="800" y="793" font-family="Arial,Helvetica,sans-serif" text-anchor="middle" font-weight="650" font-size="26" fill="#f3f7fb">Illustrative methodology — no measured speedup claimed</text>
+<text x="800" y="822" font-family="Arial,Helvetica,sans-serif" text-anchor="middle" font-size="19" fill="#a4dce4">Full study &amp; client contact: github.com/zongsm-cmyk/postgresql-query-optimization-benchmark</text>
+</svg>
