@@ -2,7 +2,15 @@
 
 **Technical note and fixed-scope B2B service** · Mhamed Askoure · Python / PostgreSQL · Morocco (remote / asynchronous)
 
-> **Need help diagnosing slow PostgreSQL queries?** A written, fixed-scope audit is available for **USD $300**: up to **three** queries, a prioritized report within **48 hours after scope approval and receipt of usable sanitized diagnostics**, and one email Q&A round. **[Request the audit by email](mailto:zongsm@gmail.com?subject=PostgreSQL%20Slow-Query%20Audit%20-%20%24300)** or contact **zongsm@gmail.com**.
+> **Need help diagnosing slow PostgreSQL queries?** A written, fixed-scope audit is available for **USD $300**: up to **three** queries, a prioritized report within **48 hours after written scope and funding agreement and receipt of usable sanitized diagnostics**, and one email Q&A round. **[Request the audit by email](mailto:zongsm@gmail.com?subject=PostgreSQL%20Slow-Query%20Audit%20-%20%24300)** or contact **zongsm@gmail.com**.
+
+## 48-hour service package — USD $300
+
+**For data engineering teams, SaaS teams and PostgreSQL consultancies:** a remote, written diagnostic for up to three slow read-only SQL queries. The 48-hour delivery window begins only after written scope and funding agreement and receipt of usable sanitized SQL, schema/index metadata and execution plans.
+
+**Practical example (illustrative, not measured):** a tenant-event ETL job retrieves the latest 50 pending events. If `EXPLAIN (ANALYZE, BUFFERS)` reveals a large scan and expensive sort, the audit evaluates the partial composite index on `(tenant_id, created_at DESC)` with `WHERE status = 'pending'`, shown below. The report specifies how to compare matched before/after execution plans, latency and buffers, plus write overhead and rollback. No percentage improvement is promised.
+
+**Deliverable:** prioritized findings, SQL/index candidates, reproducible validation steps, risks and rollback notes, and one email Q&A round. No production credentials required. [Request a paid audit](mailto:zongsm@gmail.com?subject=PostgreSQL%2048-hour%20audit%20-%20USD%20300).
 
 ## The business problem
 
@@ -48,7 +56,7 @@ WHERE status = 'pending';
 | Query scope | Review of up to **3 slow queries**, with supplied schema/index metadata and sanitized plans |
 | Diagnostic note | Evidence-backed findings on execution plans, cardinality, I/O, indexing and relevant contention |
 | Action plan | Prioritized SQL/index recommendations, commands to validate hypotheses, risks and rollback notes |
-| Delivery | Written report within **48 hours** after written agreement and receipt of required inputs |
+| Delivery | Written report within **48 hours** after written scope and funding agreement and receipt of required inputs |
 | Follow-up | One asynchronous email Q&A round |
 | Price | **USD $300**, with scope, acceptance criteria and payment arrangement agreed before work begins |
 
