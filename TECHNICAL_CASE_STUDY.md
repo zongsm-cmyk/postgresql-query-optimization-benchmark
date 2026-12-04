@@ -68,6 +68,10 @@ No production credentials are needed by email. Hands-on production changes, data
 - **No measured percentage speedup or infrastructure saving is claimed**. Any quantitative result for a client requires comparable before/after plans and workload measurements.
 - Relevant public engineering artifacts: [PostgreSQL Data Manager repository](https://github.com/zongsm-cmyk/kaggle_postgre_challenge) and [Kaggle PostgreSQL challenge write-up](https://www.kaggle.com/competitions/python-postgre-sql-data-pipeline-optimization-challenge/writeups/query-slayer-ordinal-folded-jsonb-expansion-for-p). These are portfolio references, **not proof of a particular customer's latency improvement**.
 
+## Related API reliability boundary
+
+Slow SQL and upstream API failures require different diagnostics. If the execution plan is acceptable but the application still stalls on LLM provider timeouts or HTTP 429 responses, inspect caller deadlines, retry limits and fallback behavior separately. The optional paid [LLM Reliability Rescue Kit — provider failover, circuit breaker and DLQ examples](https://mhamedasskoure.gumroad.com/l/lujvp?utm_source=github&utm_medium=postgresql_case_study&utm_campaign=api_retry_boundary_20261204) covers that Python/API failure boundary; it is not a PostgreSQL tuning tool or a prerequisite for this audit. Test any examples in a representative environment.
+
 ## Start a paid diagnostic
 
 Email **[zongsm@gmail.com](mailto:zongsm@gmail.com?subject=PostgreSQL%20Slow-Query%20Audit%20-%20%24300)** with your PostgreSQL version, hosting context, affected workload, business impact, and whether the **$300 / 48-hour written-audit** scope fits your budget. If suitable, send up to three **sanitized** SQL queries, relevant indexes and safe `EXPLAIN (ANALYZE, BUFFERS)` output **after** we agree how to handle diagnostics.
